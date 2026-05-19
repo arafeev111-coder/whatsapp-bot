@@ -1,0 +1,5 @@
+WHATSAPP_TOKEN=your_whatsapp_business_token_here
+WHATSAPP_PHONE_ID=your_whatsapp_phone_number_id_here
+CLAUDE_API_KEY=your_claude_api_key_here
+WEBHOOK_VERIFY_TOKEN=test_token
+PORT=3000
